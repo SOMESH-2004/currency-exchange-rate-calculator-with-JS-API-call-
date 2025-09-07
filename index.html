@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="styles.css"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>currency convertor</title>
+</head>
+<body>
+    <div class="container">
+        <h1>currency convertor</h1>
+        <div id="converter">
+        <div class="from">
+            <input type="number" id="amount" placeholder="Enter Amount">
+            <H4>from</H4>
+            <select id="fromCurrency"></select>
+        </div>
+        <div class="to">
+            <input type="text" id="result" placeholder="Converted Amount" readonly>
+            <h4>to</h4>
+            <select id="toCurrency"></select>
+        </div> 
+        </div>
+        <div class="exchange">
+            <button>convert</button>
+        </div>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
